@@ -1,19 +1,15 @@
 {
-  "version": "0.3.22",
-  "notes": "- A list can show as a board, by day, or as cards. Pick one under Show as on the list, or ask\n  your agent. By day opens on what is late, today and what is coming up, with the week across the\n  top, and a list your agent makes with a due date starts that way.\n- What your agent remembers about you is written to you, like \"You have two dogs\" rather than\n  \"User has two dogs\". A note you type as yourself, like \"I'm vegetarian\", is kept as \"You're\n  vegetarian\".\n- With your morning list on, Morning Brief, Today's Calendar, Commitment Sweep and Reply Watch\n  leave out what it already said. Press Run now on any of them to get the whole thing.\n- In a group text, Text Replies knows which member is you. A question one person asks another is\n  left for them to answer, and a draft never answers in someone else's place.\n- Email Manager no longer drafts a reply to a cold pitch, like a recruiter, an investor or a sales\n  offer from someone you have not dealt with. Whether to answer is yours, and Draft writes a reply\n  when you want to.\n- The line on a text or email card is written to you, like \"Sam is asking if you can move\n  Friday's call\", and a promise you make again in other words is listed once.",
-  "pub_date": "2026-11-30T20:06:16Z",
+  "version": "0.3.23",
+  "notes": "- When you talk to your agent from Archie Mobile, the answer plays on your phone only. It used to\n  play on your computer as well, a moment behind. The answer is still in the conversation on your\n  computer, with a play button, if you want to hear it there later.",
+  "pub_date": "2026-12-01T17:08:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZHAyY2hJWHA0Zm5zaXVZMUVxMVgveXNkUVZ6cHpXSGhxRC9LbWoxVmZIUmV1Ym1teXFDb2dFOVdzU2V1dzhDL3IzeGFoczN4NjBPclhmRFF4UmlCekZsZnNqdEtsWndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5MDc0CWZpbGU6QXJjaGllIGZvciBUZWFtcy5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIyCmxaeHFnaVIyME05Y3JXOGpUaFVxa0lsemwzOHZiS3lHTVIrTU1NTHY2ODhhY1ZaYzZESW1aekpJcDhwSlBSNm1PNGw5cjdRL2RvRE5sZlNoNXhiYUR3PT0K",
-      "url": "https://github.com/Otian-AI/archie-releases/releases/download/v0.3.22/ArchieBusiness_0.3.22_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZHAyY2hJWHA0ZmxyTEV3NXgzcnM5Wm5xNXJKWnZMNncrUG9qcExmSEtPTm1sR01sN0Z0M1J2TldLcWR2OVJ5NkQrdlhtclBjU2tlV0l4RlBKYS9mWCtjU0NXVkYrTVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0ODE4CWZpbGU6QXJjaGllIGZvciBUZWFtcy5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIzCjZuMFJHQ1Jyd2Y1aXFMQnF6Z0Jtb291dForT1NpczZDYWN4UjRUd2RMZER4UVJnZjYyTSsyWis2RTVqWlV6VXh1bk0rZmhJbWRUV2FMWHFIMkNLNkFnPT0K",
+      "url": "https://github.com/Otian-AI/archie-releases/releases/download/v0.3.23/ArchieBusiness_0.3.23_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZHAyY2hJWHA0Zm5zaXVZMUVxMVgveXNkUVZ6cHpXSGhxRC9LbWoxVmZIUmV1Ym1teXFDb2dFOVdzU2V1dzhDL3IzeGFoczN4NjBPclhmRFF4UmlCekZsZnNqdEtsWndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5MDc0CWZpbGU6QXJjaGllIGZvciBUZWFtcy5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIyCmxaeHFnaVIyME05Y3JXOGpUaFVxa0lsemwzOHZiS3lHTVIrTU1NTHY2ODhhY1ZaYzZESW1aekpJcDhwSlBSNm1PNGw5cjdRL2RvRE5sZlNoNXhiYUR3PT0K",
-      "url": "https://github.com/Otian-AI/archie-releases/releases/download/v0.3.22/ArchieBusiness_0.3.22_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZHAyY2hJWHA0ZnY3R1hJMVF6YkF5S0NRemE5ZEV6dW51dk0rWDJtMmxFaWQxRU5KWno2QUlPSjJUMkVLdXhOT0FmcUZITVBla1pNZ2dsOUZ3cSt1aVNwcGVsK2cvd2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY3OTc0CWZpbGU6QXJjaGllIGZvciBUZWFtc18wLjMuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4yMgpRKzY5cFJZdjJORWhKZVZIcytka01iNW5QT0FNeDFPcEN1MFNkQ1ErcnRXMG5kc0NEQmxqNU05N1B1cnNYenlwSTlnVTg4cTl6WE1JejVxcGovMHhBUT09Cg==",
-      "url": "https://github.com/Otian-AI/archie-releases/releases/download/v0.3.22/ArchieBusiness_0.3.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZHAyY2hJWHA0ZmxyTEV3NXgzcnM5Wm5xNXJKWnZMNncrUG9qcExmSEtPTm1sR01sN0Z0M1J2TldLcWR2OVJ5NkQrdlhtclBjU2tlV0l4RlBKYS9mWCtjU0NXVkYrTVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0ODE4CWZpbGU6QXJjaGllIGZvciBUZWFtcy5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIzCjZuMFJHQ1Jyd2Y1aXFMQnF6Z0Jtb291dForT1NpczZDYWN4UjRUd2RMZER4UVJnZjYyTSsyWis2RTVqWlV6VXh1bk0rZmhJbWRUV2FMWHFIMkNLNkFnPT0K",
+      "url": "https://github.com/Otian-AI/archie-releases/releases/download/v0.3.23/ArchieBusiness_0.3.23_universal.app.tar.gz"
     }
   }
 }
