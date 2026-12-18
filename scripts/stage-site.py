@@ -24,7 +24,13 @@ EXTRA = {'assets/articles.json', 'assets/ai-glossary-final.md', 'data/public-cat
          # Who Archie is when it signs in to an app that reads client documents (Shop): the
          # address is the app's client id (archie_net::mcp_auth::CLIENT_DOCUMENT), and a server
          # fetches it on every sign-in. Moving or editing it breaks every one of those sign-ins.
-         'archie/oauth-client.json'}
+         'archie/oauth-client.json',
+         # Who the Archie test client is, for the Personal Agent Protocol (poppy.json) sites it
+         # tests: the first address is its client id and names the second, its public keys. A site
+         # fetches both on every Session the test client starts, so moving or editing either breaks
+         # them. Both are written by `poppy-probe public`; the private keys never leave the
+         # computer that made them.
+         'poppy/archie-test-client.json', 'poppy/archie-test-client-jwks.json'}
 # Images no page, stylesheet, script or generator uses (checked 2026-11-13): old screenshots, and
 # the portraits' full-size originals, which the 300px cuts replaced on 2026-11-12. They stay in the
 # repo and off the site, where they were 15 MB of every deploy. stage() stops if a page names one.

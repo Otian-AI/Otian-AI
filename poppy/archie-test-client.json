@@ -1,0 +1,9 @@
+{
+  "client_id": "https://otianai.com/poppy/archie-test-client.json",
+  "client_name": "Archie test client",
+  "jwks_uri": "https://otianai.com/poppy/archie-test-client-jwks.json",
+  "redirect_uris": [
+    "http://127.0.0.1/callback"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt"
+}

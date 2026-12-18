@@ -13,7 +13,7 @@ for path in ['WAR-ROOM.md', 'HUDSON-DASHBOARD.md', 'TRUST.md', 'FACTS.md', 'READ
 for path in ['index.html', 'archie/personal/index.html', 'archie/business/index.html',
              'services/index.html', 'assets/Otian-Standard.pdf', 'js/access.js',
              'phone/sw.js', 'phone/manifest.webmanifest', '.well-known/security.txt',
-             'app/index.html']:
+             'app/index.html', 'poppy/archie-test-client.json', 'poppy/archie-test-client-jwks.json']:
     assert stage.public_file(path), path
 
 # Every page folder is published or named here as kept off the site. `app/` was made on September
