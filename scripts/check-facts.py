@@ -79,9 +79,11 @@ def allowed_figures(facts_path):
 
 
 # A "Checked: 2026-08-19" stamp on a row in FACTS.md's "Other companies' prices" table, or a
-# bare date in the last cell of a TRUST.md competitor-claim row.
+# bare date in the last cell of a TRUST.md competitor-claim row. The source cell before the date
+# may list several links; until December 21, 2026 this matched only a cell holding exactly one,
+# so 36 rows with two or more never went stale and were missed by two re-reads.
 CHECKED = re.compile(r"Checked:\s*(\d{4})-(\d{2})-(\d{2})")
-TRUST_CLAIM_ROW = re.compile(r"^\|.*\|\s*`?https?://[^`|]+`?\s*\|\s*(\d{4})-(\d{2})-(\d{2})\s*\|")
+TRUST_CLAIM_ROW = re.compile(r"^\|.*\|\s*`?https?://[^|]*\|\s*(\d{4})-(\d{2})-(\d{2})\s*\|")
 STALE_AFTER_DAYS = 90
 
 
