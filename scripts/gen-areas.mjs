@@ -34,7 +34,21 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import module from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
+
+// The app's files import each other without an extension ("./audience"), which its bundler fills in
+// and Node does not. Fill it in here too, or the first such import stops the run.
+module.registerHooks?.({
+  resolve(specifier, context, next) {
+    try {
+      return next(specifier, context);
+    } catch (err) {
+      if (specifier.startsWith(".") && !path.extname(specifier)) return next(specifier + ".ts", context);
+      throw err;
+    }
+  },
+});
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const ARCHIE = "/Users/Games/Desktop/Code/Archie";
