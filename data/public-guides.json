@@ -236,7 +236,7 @@
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-08-15",
-      "updated_at": "2026-11-13",
+      "updated_at": "2026-12-07",
       "section": "connect_ai_account",
       "setup_key": "provider:custom",
       "video": "api-key.mp4",
@@ -248,7 +248,7 @@
         },
         {
           "type": "text",
-          "text": "Example: Venice's address is https://api.venice.ai/api/v1, its keys are in the API settings on its site, and the model name is any from its model list, copied exactly."
+          "text": "Example: Venice's address is https://api.venice.ai/api/v1, its keys are in the API settings on its site, and the model name is any from its model list, copied exactly. The guide called Connecting your Venice account walks through it."
         },
         {
           "type": "heading",
@@ -307,7 +307,7 @@
         },
         {
           "type": "note",
-          "text": "Web search and reading photos are off on this row, because Archie can't know what an unlisted provider supports; the free Google key under Pictures covers photos. For a model on this computer, open this panel with Ollama, LM Studio or llama.cpp running: Archie lists your models and connects the one you pick, after checking it can use Archie's tools."
+          "text": "Web search and reading photos are off on this row, because Archie can't know what an unlisted provider supports; the free Google key under Pictures covers photos. Venice is the exception for photos: Archie reads them with a model of Venice's that can see, on the same key. For a model on this computer, open this panel with Ollama, LM Studio or llama.cpp running: Archie lists your models and connects the one you pick, after checking it can use Archie's tools."
         }
       ]
     },
@@ -1286,6 +1286,102 @@
       ]
     },
     {
+      "id": "connect-venice",
+      "title": "Connecting your Venice account",
+      "summary": "Run your agent on a Venice model by pasting Venice's address, a model name and a key into Another provider: about 10 minutes.",
+      "category": "productivity",
+      "author": "Otian AI",
+      "visibility": "public",
+      "created_at": "2026-11-12",
+      "updated_at": "2026-12-07",
+      "section": "connect_ai_account",
+      "read_minutes": 2,
+      "body": [
+        {
+          "type": "text",
+          "text": "Venice isn't one of the seven AI companies in Archie's list, and it still works: choose Another provider and paste three things copied from Venice."
+        },
+        {
+          "type": "text",
+          "text": "Venice's model list marks each model Private or Anonymized. What those labels mean for your messages is Venice's to say, and its own site explains it."
+        },
+        {
+          "type": "heading",
+          "text": "Before you start"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Venice account, made at venice.ai.",
+            "Credit on that account. You can make a key before adding any, but your agent can't answer until there is some.",
+            "About 10 minutes."
+          ]
+        },
+        {
+          "type": "setup_steps",
+          "items": [
+            {
+              "text": "Open Venice's API settings on this computer, and sign in.",
+              "copy": "https://venice.ai/settings/api",
+              "note": "Venice shows the key only once, so one made on a phone has to be mailed to yourself."
+            },
+            {
+              "text": "Press Generate New API Key, give it a description, and choose Inference Only as the type.",
+              "copy": "{agentName}",
+              "note": "Leave Expires at empty, or the key stops working on that date. A spending limit is fine; your agent stops answering when it is reached, until the limit resets."
+            },
+            {
+              "text": "Press Generate, and copy the key from the box Venice shows."
+            },
+            {
+              "text": "In Archie, open your agent's Setup tab. Under AI account, press More AI companies, or a model on this computer, then choose Another provider."
+            },
+            {
+              "text": "Copy Venice's address into the Address box.",
+              "copy": "https://api.venice.ai/api/v1"
+            },
+            {
+              "text": "Copy a model name into the Model box. This one can use tools, which your agent needs to do things for you.",
+              "copy": "deepseek-v4-1-flash",
+              "note": "It did best of the models we tried on Venice. Another model on Venice's list may work if it shows Function Calling; copy its name exactly, with every dash."
+            },
+            {
+              "text": "Paste your key in the key box, and press Connect."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "You'll know it worked when"
+        },
+        {
+          "type": "text",
+          "text": "Archie tests the key at Venice's address before saving anything. Once it's saved, the Another provider row reads \"in use\"."
+        },
+        {
+          "type": "heading",
+          "text": "If something goes wrong"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Refused right away: copy the key again, all of it, with no space before or after.",
+            "Saved, but no answers: first copy the key again, as above. If that doesn't fix it, the Venice account may have no credit, which Archie can't check. Add credit on Venice's site.",
+            "Replies say something about the model: copy the model name again, exactly as Venice's list writes it.",
+            "Answers stopped partway through a day: the key's spending limit was reached. Raise or remove it in Venice's API settings."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "In our tests, the private models we tried on Venice, this one included, more often said something was saved when it wasn't than Claude does. When it matters, check the list or the calendar yourself."
+        },
+        {
+          "type": "note",
+          "text": "A photo you send your agent is read by GLM 5.3 Flash, a model of Venice's that can see, on the same key, for well under a cent a photo. Making pictures still needs the free Google key under Pictures. Web search is off on Another provider, because Archie can't know what a provider outside its list supports."
+        }
+      ]
+    },
+    {
       "id": "connect-xai",
       "title": "Connecting your xAI (Grok) account",
       "summary": "Paste an xAI (Grok) API key into Archie: about 10 minutes, a card, and a few dollars of credit.",
@@ -1816,7 +1912,7 @@
       "body": [
         {
           "type": "text",
-          "text": "Connect one of these seven AI companies with a key, or another through the Another provider row. Your agent thinks with it."
+          "text": "Connect one of these seven AI companies with a key, or another, such as Venice, through the Another provider row. Your agent thinks with it."
         },
         {
           "type": "heading",

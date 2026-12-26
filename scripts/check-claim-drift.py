@@ -103,6 +103,10 @@ HOLDINGS = {
     "guided-session invoices": ["invoice"],
     "refused checkouts": ["refused", "checkout that was refused"],
     "sealed phone messages": ["sealed", "between your computer and your phone"],
+    # The three below joined on 2026-12-25, two months after the first of them shipped.
+    "a phone's notification address": ["address Apple or Google issued for that phone"],
+    "the Claude and ChatGPT connector": ["add your agent to Claude or ChatGPT"],
+    "how you heard about Archie": ["How you heard about Archie"],
 }
 for label, spellings in HOLDINGS.items():
     require(

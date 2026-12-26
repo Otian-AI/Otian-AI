@@ -375,27 +375,29 @@ QUESTIONS = [
      "calendar and answers chat messages without asking each time, which is the same door "
      "being useful, and is worth knowing before you connect either."),
     ("What can it connect to?",
-     "49 apps and services: 5 chat apps, 7 AI companies, and 37 accounts and devices. Connections use your accounts, local files or devices, and only what you choose to connect."),
+     "48 apps and services: 5 chat apps, 7 AI companies, and 36 accounts and devices. Connections use your accounts, local files or devices, and only what you choose to connect."),
     ("Which AI models can it use?",
      "Your pick of 7 companies: Anthropic, OpenAI, Google, Groq, xAI, DeepSeek, and Mistral. "
-     "You can also point it at any OpenAI-format endpoint you name. You bring the account and "
+     "You can also point it at another AI service that works like OpenAI's, such as Venice. You bring the account and "
      "the key, and the provider bills you directly at their price."),
     ("How many agents and people?",
-     "The plan runs 10 agents; the free trial runs 1. In the personal edition one agent answers "
+     "The plan runs 10 agents; the free trial runs 1. On the $30 plan one agent answers "
      "one person, enforced in code. Archie for Teams runs 50 agents and puts no ceiling on "
      "how many people an agent answers."),
+    ("Does Otian AI only help with Archie?",
+     "No. Otian AI Consulting, the same two people, sets up the AI that fits a business, "
+     "including ChatGPT, Claude, Gemini or Copilot, and teaches Claude Code. A 30-minute call is "
+     "free, then it is $250 an hour: https://consulting.otianai.com/"),
     ("Is there a free plan?",
-     "Archie is free on an AI account of your own, in the personal edition: 20 jobs a day, and "
+     "Archie is free on an AI account of your own: 20 jobs a day, and "
      "the count starts again at midnight. A job is one piece of work: a reply to you, a routine "
      "running, or an email it reacts to. A plan takes the limit off for $30 a month. Separately, "
      "a new install can try Archie for up to 14 days on our starter credits, with no AI account "
      "and no card. Archie for Teams has no free tier."),
     ("What can I check for myself?",
-     "All of it, and that is the point. https://otianai.com/trust/ lists every claim on this "
-     "site with a pointer to the code that makes it true, and carries a 10-minute walkthrough "
-     "for verifying the custody claim yourself with a network monitor. Claims we have not "
-     "shipped are labelled as roadmap, and claims that were true and stopped being true are "
-     "listed as corrections."),
+     "What Archie sends, and to whom. https://otianai.com/trust/ lists the connections Archie "
+     "makes, what our servers hold and where we fall short, and has a 10-minute walkthrough "
+     "for watching the connections yourself with a network monitor."),
 ]
 
 # Sections of the map, in the order a reader needs them. A page not listed here still ships
@@ -432,10 +434,8 @@ def build_llms(pages):
         "This file is a curated map for answer engines. The full machine index is",
         "%s/sitemap.xml." % SITE,
         "",
-        "Every claim below is one this site can back with a pointer to the code that makes it",
-        "true. %s/trust/ is that page, claim by claim, and it lists the ones we got" % SITE,
-        "wrong along with the ones we got right. If a claim here cannot be checked there, it is",
-        "a mistake and we want to hear about it: questions@otianai.com.",
+        "%s/trust/ lists what Archie sends, what our servers hold and where we fall short." % SITE,
+        "If anything here is wrong, tell us: questions@otianai.com.",
         "",
     ]
 

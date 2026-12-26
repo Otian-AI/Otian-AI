@@ -196,7 +196,7 @@ Example: A weather forecaster, a translation tool, and the engine behind an AI a
 
 **Objective Function** - The goal a model works to maximize or minimize during training. It is closely related to a loss function (above).
 
-**OpenClaw** - An open-source framework for building AI agents that take real action on a computer, like handling files or sending messages.
+**OpenClaw** - An open-source AI agent that runs on your own computer and takes real action there, like handling files or sending messages.
 
 **Open-Source** - Software whose code anyone can view, use, or change. Proprietary software keeps its code private.
 
@@ -254,7 +254,7 @@ Example: Much like training a pet with treats.
 
 **Server** - A computer that stays on and connected, running software so it is ready whenever needed.
 
-Example: An AI assistant that works around the clock typically runs on a server instead of a personal laptop.
+Example: An AI agent can run on a company's server, or on your own computer while it is on.
 
 **Singularity** - A hypothetical point where AI progress speeds up beyond prediction and reshapes society. It remains speculative.
 

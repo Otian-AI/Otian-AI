@@ -112,7 +112,7 @@
             var plan = answers.edition === 'business'
               ? 'Archie for Teams is $99 a month or $999 a year'
               : answers.edition === 'personal'
-                ? 'Personal is $30 a month or $299 a year'
+                ? 'Archie is $30 a month or $299 a year'
                 : 'Archie is $30 a month or $299 a year; Archie for Teams is $99 a month or $999 a year';
             return '<strong>How pricing works:</strong> the 30-minute discovery call is free. Guided setup is $250 an hour. ' + plan + ', with AI usage billed separately on your own account, and plans can be bought now. <a href="../archie/pricing/">Every cost, in full</a>.';
           }
