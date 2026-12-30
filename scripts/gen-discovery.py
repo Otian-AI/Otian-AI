@@ -328,20 +328,24 @@ def build_robots():
 # it, what does it cost, what is true about the data, what can it not do.
 # ---------------------------------------------------------------------------
 
-SUMMARY = """Archie is a desktop app that runs your own AI agent on your own computer, for the
-owner who runs a small business alone. The agent drafts replies to new leads, tracks unpaid
-invoices and keeps the calendar whenever your computer is on, and nothing goes out in your name
-until you say yes. It answers on your phone. Otian AI is the two-person company that makes
-it."""
+# Rewritten December 30, 2026 to match the home page Jett approved on December 29, which opens
+# for one person. Until then this opened on the owner who runs a small business alone, and that
+# owner is now the last clause rather than the first.
+SUMMARY = """Archie is an AI assistant that lives on your computer, as a desktop app for Mac and
+Windows. It drafts your replies, keeps your calendar and remembers bills and birthdays, and
+nothing goes out in your name until you say yes. It answers on your phone. For someone who runs
+a business alone, it also handles new leads and unpaid invoices. Otian AI is the two-person
+company that makes it."""
 
 # The block that answers the question an answer engine is usually being asked. Each pair is
 # a question somebody types and the shortest true answer, with the limitation in the same
 # breath rather than in a later sentence that will be cut off.
 QUESTIONS = [
     ("What is Archie?",
-     "A desktop app that runs an AI agent on your own computer, made for a business you run "
-     "alone. It handles new leads, unpaid invoices, mail, the calendar and recurring jobs, and "
-     "you reach it from Archie Mobile, Telegram, Discord, Slack, Matrix, or iMessage "
+     "A desktop app that runs an AI agent on your own computer, for one person. It drafts "
+     "replies, keeps the calendar, remembers bills, birthdays and promises, and runs recurring "
+     "jobs; for someone who runs a business alone, it also handles new leads and unpaid "
+     "invoices. You reach it from Archie Mobile, Telegram, Discord, Slack, Matrix, or iMessage "
      "on a Mac. It is not a chatbot you open and type into: it runs on a schedule and comes "
      "back when it has something."),
     ("Does Otian AI see my conversations?",
