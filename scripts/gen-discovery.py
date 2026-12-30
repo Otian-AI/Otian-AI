@@ -379,10 +379,10 @@ QUESTIONS = [
      "calendar and answers chat messages without asking each time, which is the same door "
      "being useful, and is worth knowing before you connect either."),
     ("What can it connect to?",
-     "48 apps and services: 5 chat apps, 7 AI companies, and 36 accounts and devices. Connections use your accounts, local files or devices, and only what you choose to connect."),
+     "49 apps and services: 5 chat apps, 8 AI companies, and 36 accounts and devices. Connections use your accounts, local files or devices, and only what you choose to connect."),
     ("Which AI models can it use?",
-     "Your pick of 7 companies: Anthropic, OpenAI, Google, Groq, xAI, DeepSeek, and Mistral. "
-     "You can also point it at another AI service that works like OpenAI's, such as Venice. You bring the account and "
+     "Your pick of 8 companies: Anthropic, OpenAI, Google, Groq, xAI, DeepSeek, Mistral, and Venice. "
+     "You can also point it at another AI service that works like OpenAI's. You bring the account and "
      "the key, and the provider bills you directly at their price."),
     ("How many agents and people?",
      "The plan runs 10 agents; the free trial runs 1. On the $30 plan one agent answers "

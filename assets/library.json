@@ -386,9 +386,9 @@
       "lede": "Which companies build the AI Archie uses, and how you pick one.",
       "youtube": "F7n4Fzk4rxw",
       "seconds": 60,
-      "notes_heading": "The seven AI companies Archie works with",
+      "notes_heading": "The eight AI companies Archie works with",
       "notes": [
-        "Anthropic, OpenAI, Google, Groq, xAI, DeepSeek and Mistral. Another provider, the eighth choice, is for any service that works like OpenAI&rsquo;s.",
+        "Anthropic, OpenAI, Google, Groq, xAI, DeepSeek, Mistral and Venice. Another provider, the ninth choice, is for any other service that works like OpenAI&rsquo;s.",
         "<a href=\"../../trust/#providers\">The Trust page</a> quotes what each company says about training on what you send."
       ],
       "words": [

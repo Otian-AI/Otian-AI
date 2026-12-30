@@ -43,7 +43,7 @@
       } catch (e) { /* default light */ }
     })();
   </script>
-  <link rel="stylesheet" href="../css/styles.css?v=20261225-1" />
+  <link rel="stylesheet" href="../css/styles.css?v=20261230-1" />
   <style>
     /* Trust: the "in their own words" provider-quote block. Scoped to this page. */
     .trust-quotes { margin-top: 52px; }
@@ -255,7 +255,7 @@
             <span class="trust-answer-num">3</span>
             <div>
               <h3>Your AI company&rsquo;s training policy</h3>
-              <p>Anthropic, OpenAI, Groq and xAI say API content is not used for training by default. Google says that only of paid usage. On Mistral&rsquo;s paid plan you can opt out. DeepSeek trains on it.</p>
+              <p>Anthropic, OpenAI, Groq and xAI say API content is not used for training by default. Google says that only of paid usage. On Mistral&rsquo;s paid plan you can opt out. DeepSeek trains on it. Venice&rsquo;s privacy policy says Venice keeps none of it. On a model Venice marks Anonymized, the company running the model may keep or use it.</p>
             </div>
           </div>
         </div>
@@ -312,6 +312,12 @@
               <p class="trust-quote-para">Read this one before you connect DeepSeek. Its terms say nothing about training. Its privacy policy says personal data is used &ldquo;to train and improve our technology&rdquo; and is collected, processed and stored &ldquo;in People&rsquo;s Republic of China&rdquo;, with no end date on retention.</p>
               <p class="trust-quote-para">Its opt-out depends on where you live. Its models are open weight, so a copy you run on your own hardware and point Archie at sends DeepSeek nothing; that is the only form of it we would call safe.</p>
               <span class="trust-quote-src">Read it directly: <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noopener">DeepSeek Privacy Policy</a></span>
+            </li>
+            <li class="trust-quote-item">
+              <span class="trust-quote-co">Venice</span>
+              <p class="trust-quote-para">Venice&rsquo;s privacy policy says Venice doesn&rsquo;t collect or keep what you send. On a model Venice marks Private, the company running the model may not keep or use it past the answer. On one marked Anonymized, that company may keep or use it.</p>
+              <span class="trust-quote-note">Archie starts your agent on models Venice marks Private, and shows the mark under the model you pick. We read the version effective November 26, 2026, on December 30, 2026.</span>
+              <span class="trust-quote-src">Read it directly: <a href="https://venice.ai/legal/privacy-policy" rel="noopener">Venice Privacy Policy</a></span>
             </li>
           </ul>
         </div>
@@ -1004,7 +1010,7 @@
                 <div class="mon-window" role="group" aria-label="What a network monitor shows while Archie runs on your own AI account">
                   <div class="mon-bar" aria-hidden="true"><span></span><span></span><span></span><b>Connections &middot; Archie</b></div>
                   <ul class="mon-rows">
-                    <li class="mon-row mon-row--theirs"><i class="mon-dot" aria-hidden="true"></i><code>api.anthropic.com</code><span>your agent thinking, on your key: whichever of the 7 you connected</span></li>
+                    <li class="mon-row mon-row--theirs"><i class="mon-dot" aria-hidden="true"></i><code>api.anthropic.com</code><span>your agent thinking, on your key: whichever of the 8 you connected</span></li>
                     <li class="mon-row mon-row--theirs"><i class="mon-dot" aria-hidden="true"></i><code class="mon-plain">the accounts you connected</code><span>your mail, calendar and chat, on your own tokens</span></li>
                     <li class="mon-row mon-row--ours"><i class="mon-dot" aria-hidden="true"></i><code>archie-4f35.onrender.com</code><span>your license note, add-on install counts</span><em>blocked</em></li>
                     <li class="mon-row mon-row--theirs"><i class="mon-dot" aria-hidden="true"></i><code>firestore.googleapis.com</code><span>sign-in and plan check; the version ping until you turn it off</span></li>
@@ -1214,9 +1220,9 @@
     </div>
   </footer>
 
-  <script src="../js/nav.js?v=20261225-1"></script>
-  <script src="../js/proof.js?v=20261225-1" defer></script>
-  <script type="module" src="../js/account-nav.js?v=20261225-1"></script>
-  <script src="../js/packet-map.js?v=20261225-1" defer></script>
+  <script src="../js/nav.js?v=20261230-1"></script>
+  <script src="../js/proof.js?v=20261230-1" defer></script>
+  <script type="module" src="../js/account-nav.js?v=20261230-1"></script>
+  <script src="../js/packet-map.js?v=20261230-1" defer></script>
 </body>
 </html>

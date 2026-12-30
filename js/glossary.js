@@ -15,7 +15,7 @@ import {
   makeStartHere,
   makeBigPicture,
   makeJumpNav
-} from './glossary-card.js?v=20261225-1';
+} from './glossary-card.js?v=20261230-1';
 
 (function () {
   'use strict';

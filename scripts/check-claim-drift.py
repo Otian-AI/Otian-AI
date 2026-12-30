@@ -59,11 +59,12 @@ def require(condition, message):
 # ---------------------------------------------------------------------------
 # 1. The provider roster.
 #
-# The product connects seven named providers plus one the user supplies. Any page that
-# lists providers at all must list all seven, because the two that went missing last time
-# were the two with the worst answers, which made the table read better than the truth.
+# The product connects eight named providers plus one the user supplies (Venice became the
+# eighth with Archie 0.3.26, December 30, 2026). Any page that lists providers at all must
+# list all eight, because the two that went missing last time were the two with the worst
+# answers, which made the table read better than the truth.
 # ---------------------------------------------------------------------------
-PROVIDERS = ["Anthropic", "OpenAI", "Groq", "Gemini", "Mistral", "DeepSeek", "xAI"]
+PROVIDERS = ["Anthropic", "OpenAI", "Groq", "Gemini", "Mistral", "DeepSeek", "xAI", "Venice"]
 
 trust_html = read("trust", "index.html")
 trust = strip_tags(trust_html)

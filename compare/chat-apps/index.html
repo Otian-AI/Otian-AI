@@ -40,7 +40,7 @@
       } catch (e) { /* default light */ }
     })();
   </script>
-  <link rel="stylesheet" href="../../css/styles.css?v=20261225-1" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261230-1" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -210,6 +210,7 @@
         <figure class="ch-figure mt-40 fade-up delay-1">
           <input type="radio" class="ch-radio" name="ch-ai" id="ch-anthropic" value="anthropic" checked>
           <input type="radio" class="ch-radio" name="ch-ai" id="ch-openai" value="openai">
+          <input type="radio" class="ch-radio" name="ch-ai" id="ch-venice" value="venice">
           <input type="radio" class="ch-radio" name="ch-ai" id="ch-gemini" value="gemini">
           <input type="radio" class="ch-radio" name="ch-ai" id="ch-xai" value="xai">
           <input type="radio" class="ch-radio" name="ch-ai" id="ch-groq" value="groq">
@@ -220,6 +221,7 @@
             <div class="ch-bar" role="group" aria-label="Which AI company your agent thinks with">
               <label class="ch-opt" for="ch-anthropic">Claude<i>by Anthropic</i></label>
               <label class="ch-opt" for="ch-openai">ChatGPT<i>by OpenAI</i></label>
+              <label class="ch-opt" for="ch-venice">Venice<i>&nbsp;</i></label>
               <label class="ch-opt" for="ch-gemini">Gemini<i>by Google</i></label>
               <label class="ch-opt" for="ch-xai">Grok<i>by xAI</i></label>
               <label class="ch-opt" for="ch-groq">Groq<i>&nbsp;</i></label>
@@ -227,17 +229,18 @@
               <label class="ch-opt" for="ch-mistral">Mistral<i>&nbsp;</i></label>
             </div>
           </div>
-          <div class="ch-scene" role="img" aria-label="An illustration of seven pads on a floor, one for each AI company your agent can think with: Anthropic, OpenAI, Google, xAI, Groq, DeepSeek and Mistral. At the back, one plain chat window standing for the chat apps, with a cord to every company, because each company's own chat app answers with the AI that company runs and no other. In front, your own computer running Archie on its Setup page, where the AI account is picked, with a cord running from it across the floor to the pad you picked, and your agent standing on that pad holding the cord's end. Pick any of the seven above and the agent carries the cord to that company's pad; the chat window's cords never move.">
+          <div class="ch-scene" role="img" aria-label="An illustration of eight pads on a floor, one for each AI company your agent can think with: Anthropic, OpenAI, Venice, Google, xAI, Groq, DeepSeek and Mistral. At the back, one plain chat window standing for the chat apps, with a cord to every company, because each company's own chat app answers with the AI that company runs and no other. In front, your own computer running Archie on its Setup page, where the AI account is picked, with a cord running from it across the floor to the pad you picked, and your agent standing on that pad holding the cord's end. Pick any of the eight above and the agent carries the cord to that company's pad; the chat window's cords never move.">
             <div class="ch-box" aria-hidden="true">
               <div class="ch-floor"><div class="ch-plane">
                 <div class="ch-grid"></div>
                 <svg class="ch-paths" aria-hidden="true" focusable="false">
-                  <g class="ch-w"><path d="M222,4 L60,141" class="dashed"/><path d="M234,4 L126,120" class="dashed"/><path d="M246,4 L192,107" class="dashed"/><path d="M258,4 L258,103" class="dashed"/><path d="M270,4 L324,107" class="dashed"/><path d="M282,4 L390,120" class="dashed"/><path d="M294,4 L456,141" class="dashed"/></g>
-                  <g class="ch-n"><path d="M149,4 L26,159" class="dashed"/><path d="M158,4 L76,137" class="dashed"/><path d="M167,4 L126,123" class="dashed"/><path d="M176,4 L176,119" class="dashed"/><path d="M185,4 L226,123" class="dashed"/><path d="M194,4 L276,137" class="dashed"/><path d="M203,4 L326,159" class="dashed"/></g>
+                  <g class="ch-w"><path d="M206,4 L38,146" class="dashed"/><path d="M218,4 L98,125" class="dashed"/><path d="M230,4 L158,111" class="dashed"/><path d="M242,4 L218,104" class="dashed"/><path d="M254,4 L278,104" class="dashed"/><path d="M266,4 L338,111" class="dashed"/><path d="M278,4 L398,125" class="dashed"/><path d="M290,4 L458,146" class="dashed"/></g>
+                  <g class="ch-n"><path d="M158.5,4 L29,165" class="dashed"/><path d="M167.5,4 L75,143" class="dashed"/><path d="M176.5,4 L121,128" class="dashed"/><path d="M185.5,4 L167,120" class="dashed"/><path d="M194.5,4 L213,120" class="dashed"/><path d="M203.5,4 L259,128" class="dashed"/><path d="M212.5,4 L305,143" class="dashed"/><path d="M221.5,4 L351,165" class="dashed"/></g>
                   <path class="ch-cord" d="M478,364 C380,372 130,245 60,165"/>
                 </svg>
                 <div class="ch-pad" data-ai="anthropic"></div>
                 <div class="ch-pad" data-ai="openai"></div>
+                <div class="ch-pad" data-ai="venice"></div>
                 <div class="ch-pad" data-ai="gemini"></div>
                 <div class="ch-pad" data-ai="xai"></div>
                 <div class="ch-pad" data-ai="groq"></div>
@@ -245,6 +248,7 @@
                 <div class="ch-pad" data-ai="mistral"></div>
                 <div class="ch-nm" data-ai="anthropic">Anthropic</div>
                 <div class="ch-nm" data-ai="openai">OpenAI</div>
+                <div class="ch-nm" data-ai="venice">Venice</div>
                 <div class="ch-nm" data-ai="gemini">Google</div>
                 <div class="ch-nm" data-ai="xai">xAI</div>
                 <div class="ch-nm" data-ai="groq">Groq</div>
@@ -309,19 +313,20 @@
                   </div>
                   <div class="da-pane">
                   <div class="da-tabhead"><span class="rail"></span><div class="tx"><h2>Setup</h2><p>What Ember needs to run, how it answers, who may message it, its technical log, and how to delete it. The outside services it reaches are on Connections.</p></div></div>
-                  <div class="da-setuphead"><h3>AI account</h3><div class="note"><span class="ch-v" data-ai="anthropic">Claude (by Anthropic)</span><span class="ch-v" data-ai="openai">ChatGPT (by OpenAI)</span><span class="ch-v" data-ai="gemini">Gemini (by Google)</span><span class="ch-v" data-ai="xai">Grok (by xAI)</span><span class="ch-v" data-ai="groq">Groq</span><span class="ch-v" data-ai="deepseek">DeepSeek</span><span class="ch-v" data-ai="mistral">Mistral</span></div></div>
+                  <div class="da-setuphead"><h3>AI account</h3><div class="note"><span class="ch-v" data-ai="anthropic">Claude (by Anthropic)</span><span class="ch-v" data-ai="openai">ChatGPT (by OpenAI)</span><span class="ch-v" data-ai="venice">Venice</span><span class="ch-v" data-ai="gemini">Gemini (by Google)</span><span class="ch-v" data-ai="xai">Grok (by xAI)</span><span class="ch-v" data-ai="groq">Groq</span><span class="ch-v" data-ai="deepseek">DeepSeek</span><span class="ch-v" data-ai="mistral">Mistral</span></div></div>
                   <div class="da-keycard">
                   <div class="da-keycard-t">Replace key or switch service</div>
                   <div class="da-picklist">
                   <div class="da-pick" data-ai="anthropic"><span class="radio"><i></i></span><span class="tx"><span class="l">Claude (by Anthropic)</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">recommended; your free credits run on it</span></span><span class="da-pickact">Replace</span></div>
                   <div class="da-pick" data-ai="openai"><span class="radio"><i></i></span><span class="tx"><span class="l">ChatGPT (by OpenAI)</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">makes pictures, and searches the web</span></span><span class="da-pickact">Replace</span></div>
+                  <div class="da-pick" data-ai="venice"><span class="radio"><i></i></span><span class="tx"><span class="l">Venice</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">Venice&rsquo;s Private models; dollars or Diem</span></span><span class="da-pickact">Replace</span></div>
                   <div class="da-pick" data-ai="gemini"><span class="radio"><i></i></span><span class="tx"><span class="l">Gemini (by Google)</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">makes pictures</span></span><span class="da-pickact">Replace</span></div>
                   <div class="da-pick" data-ai="xai"><span class="radio"><i></i></span><span class="tx"><span class="l">Grok (by xAI)</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">searches the web; needs prepaid credit</span></span><span class="da-pickact">Replace</span></div>
                   <div class="da-pick" data-ai="groq"><span class="radio"><i></i></span><span class="tx"><span class="l">Groq</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">very cheap; needs a card on file</span></span><span class="da-pickact">Replace</span></div>
                   <div class="da-pick" data-ai="deepseek"><span class="radio"><i></i></span><span class="tx"><span class="l">DeepSeek</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">very low cost; a Chinese company</span></span><span class="da-pickact">Replace</span></div>
                   <div class="da-pick" data-ai="mistral"><span class="radio"><i></i></span><span class="tx"><span class="l">Mistral</span><span class="n done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>in use</span><span class="n own">a French company, and the only EU one</span></span><span class="da-pickact">Replace</span></div>
                   </div>
-                  <div class="da-bill">Archie cannot see how much credit is left on this account, so it cannot warn you before it runs out. Check the balance and add funds at <span class="ch-v" data-ai="anthropic">platform.claude.com</span><span class="ch-v" data-ai="openai">platform.openai.com</span><span class="ch-v" data-ai="gemini">aistudio.google.com</span><span class="ch-v" data-ai="xai">console.x.ai</span><span class="ch-v" data-ai="groq">console.groq.com</span><span class="ch-v" data-ai="deepseek">platform.deepseek.com</span><span class="ch-v" data-ai="mistral">console.mistral.ai</span>. Turning on auto recharge while you are there is what stops it running dry in the middle of an answer.</div>
+                  <div class="da-bill">Archie cannot see how much credit is left on this account, so it cannot warn you before it runs out. Check the balance and add funds at <span class="ch-v" data-ai="anthropic">platform.claude.com</span><span class="ch-v" data-ai="openai">platform.openai.com</span><span class="ch-v" data-ai="venice">venice.ai</span><span class="ch-v" data-ai="gemini">aistudio.google.com</span><span class="ch-v" data-ai="xai">console.x.ai</span><span class="ch-v" data-ai="groq">console.groq.com</span><span class="ch-v" data-ai="deepseek">platform.deepseek.com</span><span class="ch-v" data-ai="mistral">console.mistral.ai</span>. Turning on auto recharge while you are there is what stops it running dry in the middle of an answer.</div>
                   <div class="da-compare">Not sure which to choose? <u>Compare the AI options</u></div>
                   </div>
                   </div>
@@ -335,7 +340,7 @@
               </div></div>
             </div>
           </div>
-          <figcaption>Each chat app answers with its company&rsquo;s own AI, on that company&rsquo;s servers. Your agent lives on your computer and thinks with the AI you pick, from seven, on your own account.</figcaption>
+          <figcaption>Each chat app answers with its company&rsquo;s own AI, on that company&rsquo;s servers. Your agent lives on your computer and thinks with the AI you pick, from eight, on your own account.</figcaption>
         </figure>
       </div>
     </section>
@@ -353,7 +358,7 @@
           </div>
           <div class="calm-list-item">
             <span class="calm-list-label">Pick which AI answers</span>
-            <p>Seven AI companies to choose from, on your own account, switchable any time<a class="src-cite" href="../../trust/"><span class="sr-only">Source </span>4</a>. Venice works too: pick Another provider and <a class="marketplace-text-link" href="../../docs/guides/connect-venice/">follow the Venice guide</a>.</p>
+            <p>Eight AI companies to choose from, on your own account, switchable any time<a class="src-cite" href="../../trust/"><span class="sr-only">Source </span>4</a>. Venice is one of them: <a class="marketplace-text-link" href="../../docs/guides/connect-venice/">follow the Venice guide</a>.</p>
           </div>
           <div class="calm-list-item">
             <span class="calm-list-label">Use your accounts</span>
@@ -433,7 +438,7 @@
               </tr>
               <tr>
                 <td data-label="">Which AI answers</td>
-                <td data-label="Archie" class="is-archie">Your pick of 7 companies, on your account, switchable<a class="src-cite" href="../../trust/"><span class="sr-only">Source </span>4</a></td>
+                <td data-label="Archie" class="is-archie">Your pick of 8 companies, on your account, switchable<a class="src-cite" href="../../trust/"><span class="sr-only">Source </span>4</a></td>
                 <td data-label="A chat app">Its maker&rsquo;s AI</td>
               </tr>
               <tr>
@@ -474,7 +479,7 @@
                 <p>Our price, and the AI usage on top of it, on our <a href="../../archie/pricing/">pricing page</a>.</p>
               </div>
               <div class="calm-list-item" id="src-4">
-                <span class="calm-list-label"><span class="src-n">4</span>7 AI companies, 5 chat apps</span>
+                <span class="calm-list-label"><span class="src-n">4</span>8 AI companies, 5 chat apps</span>
                 <p>Counted in Archie&rsquo;s code, and described on our <a href="../../trust/">Trust page</a>.</p>
               </div>
               <div class="calm-list-item" id="src-5">
@@ -585,10 +590,10 @@
     </div>
   </footer>
 
-  <script src="../../js/nav.js?v=20261225-1"></script>
-  <script type="module" src="../../js/account-nav.js?v=20261225-1"></script>
-  <script src="../../js/ember.js?v=20261225-1" defer></script>
-  <script src="../../js/pick-scene.js?v=20261225-1" defer></script>
-  <script src="../../js/demo-player.js?v=20261225-1"></script>
+  <script src="../../js/nav.js?v=20261230-1"></script>
+  <script type="module" src="../../js/account-nav.js?v=20261230-1"></script>
+  <script src="../../js/ember.js?v=20261230-1" defer></script>
+  <script src="../../js/pick-scene.js?v=20261230-1" defer></script>
+  <script src="../../js/demo-player.js?v=20261230-1"></script>
 </body>
 </html>
