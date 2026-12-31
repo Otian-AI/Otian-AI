@@ -1288,22 +1288,24 @@
     {
       "id": "connect-venice",
       "title": "Connecting your Venice account",
-      "summary": "Run your agent on a Venice model by pasting Venice's address, a model name and a key into Another provider: about 10 minutes.",
+      "summary": "Paste a Venice API key into Archie: about 10 minutes, and credit on your Venice account.",
       "category": "productivity",
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-11-12",
-      "updated_at": "2026-12-07",
+      "updated_at": "2026-12-29",
+      "min_app_version": "0.3.26",
       "section": "connect_ai_account",
+      "setup_key": "provider:venice",
       "read_minutes": 2,
       "body": [
         {
           "type": "text",
-          "text": "Venice isn't one of the seven AI companies in Archie's list, and it still works: choose Another provider and paste three things copied from Venice."
+          "text": "Venice runs many companies' models on one key, and its list marks each one Private or Anonymized. Venice's privacy policy (effective November 26, 2026) says Venice doesn't collect or keep what you send. On a Private model, it says, the company running the model may not keep or use it past the answer; on an Anonymized one, that company may keep or use it."
         },
         {
           "type": "text",
-          "text": "Venice's model list marks each model Private or Anonymized. What those labels mean for your messages is Venice's to say, and its own site explains it."
+          "text": "Your agent starts on models Venice marks Private. If you'd rather pick your own, the model list under its Response quality setting says which kind the model you choose is."
         },
         {
           "type": "heading",
@@ -1313,7 +1315,7 @@
           "type": "list",
           "items": [
             "A Venice account, made at venice.ai.",
-            "Credit on that account. You can make a key before adding any, but your agent can't answer until there is some.",
+            "Credit on that account, in dollars or in Diem. You can make a key before adding any, but your agent can't answer until there is some.",
             "About 10 minutes."
           ]
         },
@@ -1331,22 +1333,10 @@
               "note": "Leave Expires at empty, or the key stops working on that date. A spending limit is fine; your agent stops answering when it is reached, until the limit resets."
             },
             {
-              "text": "Press Generate, and copy the key from the box Venice shows."
+              "text": "Press Generate, and copy all of the key from the box Venice shows. It starts with VENICE_INFERENCE_KEY_."
             },
             {
-              "text": "In Archie, open your agent's Setup tab. Under AI account, press More AI companies, or a model on this computer, then choose Another provider."
-            },
-            {
-              "text": "Copy Venice's address into the Address box.",
-              "copy": "https://api.venice.ai/api/v1"
-            },
-            {
-              "text": "Copy a model name into the Model box. This one can use tools, which your agent needs to do things for you.",
-              "copy": "deepseek-v4-1-flash",
-              "note": "It did best of the models we tried on Venice. Another model on Venice's list may work if it shows Function Calling; copy its name exactly, with every dash."
-            },
-            {
-              "text": "Paste your key in the key box, and press Connect."
+              "text": "Paste it in the box above."
             }
           ]
         },
@@ -1356,7 +1346,7 @@
         },
         {
           "type": "text",
-          "text": "Archie tests the key at Venice's address before saving anything. Once it's saved, the Another provider row reads \"in use\"."
+          "text": "Within seconds, the AI account row reads \"✓ Venice\" in green."
         },
         {
           "type": "heading",
@@ -1365,19 +1355,19 @@
         {
           "type": "list",
           "items": [
-            "Refused right away: copy the key again, all of it, with no space before or after.",
-            "Saved, but no answers: first copy the key again, as above. If that doesn't fix it, the Venice account may have no credit, which Archie can't check. Add credit on Venice's site.",
-            "Replies say something about the model: copy the model name again, exactly as Venice's list writes it.",
-            "Answers stopped partway through a day: the key's spending limit was reached. Raise or remove it in Venice's API settings."
+            "Refused right away: copy the whole key again, with no space before or after.",
+            "Saved, but no answers: the Venice account may have no credit. Add some on Venice's API settings page; your agent tells you when the balance has run out.",
+            "Answers stopped partway through a day: the key's spending limit was reached. Raise or remove it in Venice's API settings.",
+            "Set up before through Another provider: that keeps working as it is. Pick Venice and paste the key again to get the three Venice models behind the Response quality setting."
           ]
         },
         {
           "type": "note",
-          "text": "In our tests, the private models we tried on Venice, this one included, more often said something was saved when it wasn't than Claude does. When it matters, check the list or the calendar yourself."
+          "text": "In our tests, the private models on Venice more often said something was saved when it wasn't than Claude does. When it matters, check the list or the calendar yourself."
         },
         {
           "type": "note",
-          "text": "A photo you send your agent is read by GLM 5.3 Flash, a model of Venice's that can see, on the same key, for well under a cent a photo. Making pictures still needs the free Google key under Pictures. Web search is off on Another provider, because Archie can't know what a provider outside its list supports."
+          "text": "A photo you send your agent is read by GLM 5.3 Flash, a model Venice marks Private that can see, on the same key, for well under a cent a photo. Making pictures still needs the free Google key under Pictures. Web search doesn't run on Venice yet; your agent answers from what it knows."
         }
       ]
     },
@@ -1461,7 +1451,8 @@
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-07-27",
-      "updated_at": "2026-08-29",
+      "updated_at": "2026-12-29",
+      "min_app_version": "0.3.26",
       "section": "getting_started",
       "setup_key": "",
       "video": "api-key.mp4",
@@ -1493,7 +1484,7 @@
         },
         {
           "type": "text",
-          "text": "You make the key on the AI company’s website in about ten minutes: Anthropic, OpenAI, Google, Groq, xAI, DeepSeek, Mistral, or one you name. There is no Otian key. Replies are billed to your account there, at its prices, and we never handle that money or take a cut."
+          "text": "You make the key on the AI company’s website in about ten minutes: Anthropic, OpenAI, Google, Groq, xAI, DeepSeek, Mistral, Venice, or one you name. There is no Otian key. Replies are billed to your account there, at its prices, and we never handle that money or take a cut."
         },
         {
           "type": "text",
@@ -1904,7 +1895,8 @@
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-07-27",
-      "updated_at": "2026-10-13",
+      "updated_at": "2026-12-29",
+      "min_app_version": "0.3.26",
       "section": "getting_started",
       "setup_key": "",
       "video": "",
@@ -1912,7 +1904,7 @@
       "body": [
         {
           "type": "text",
-          "text": "Connect one of these seven AI companies with a key, or another, such as Venice, through the Another provider row. Your agent thinks with it."
+          "text": "Connect one of these eight AI companies with a key, or another through the Another provider row. Your agent thinks with it."
         },
         {
           "type": "heading",
@@ -2002,6 +1994,15 @@
                 "✕",
                 "~10 min"
               ]
+            },
+            {
+              "cells": [
+                "[Venice](https://venice.ai/pricing)",
+                "✕",
+                "✕",
+                "✓",
+                "~10 min"
+              ]
             }
           ]
         },
@@ -2024,7 +2025,8 @@
             "Google (Gemini): free, no card in most countries. In the EEA, UK, and Switzerland, Google requires billing on even for the free tier.",
             "Anthropic, OpenAI, xAI, DeepSeek, and Mistral: a card and a small prepaid balance. $5 is plenty to start.",
             "DeepSeek: very low cost per message. The company is based in China, so that is where your messages travel.",
-            "Mistral: French, the only EU company here."
+            "Mistral: French, the only EU company here.",
+            "Venice: many companies' models on one key. Pay in dollars or in Diem. Your agent starts on models Venice marks Private, which its privacy policy says aren't kept or used past the answer."
           ]
         },
         {
@@ -2588,7 +2590,8 @@
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-07-27",
-      "updated_at": "2026-11-13",
+      "updated_at": "2026-12-29",
+      "min_app_version": "0.3.26",
       "section": "set_up_what_agent_does",
       "setup_key": "",
       "video": "",
@@ -2618,7 +2621,7 @@
         },
         {
           "type": "note",
-          "text": "Only Anthropic, OpenAI, xAI, and Groq can search; Gemini, DeepSeek, Mistral, and Another provider cannot search through Archie. Groq decides how many searches a question needs, so it has no cap; the others stop at the skill's limit."
+          "text": "Only Anthropic, OpenAI, xAI, and Groq can search; Gemini, DeepSeek, Mistral, Venice, and Another provider cannot search through Archie. Groq decides how many searches a question needs, so it has no cap; the others stop at the skill's limit."
         },
         {
           "type": "heading",
@@ -2877,7 +2880,8 @@
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-07-27",
-      "updated_at": "2026-10-27",
+      "updated_at": "2026-12-29",
+      "min_app_version": "0.3.26",
       "section": "good_to_know",
       "setup_key": "",
       "video": "",
@@ -2899,7 +2903,7 @@
           "type": "list",
           "items": [
             "An ordinary reply: a fraction of a cent.",
-            "A look-up with the Researcher skill: about 10 cents, the searches and the pages they bring back included, with at most five searches per task on Anthropic, OpenAI, and xAI. Groq charges per search but sets its own number, so it has no cap. Gemini, DeepSeek, and Mistral have no live search.",
+            "A look-up with the Researcher skill: about 10 cents, the searches and the pages they bring back included, with at most five searches per task on Anthropic, OpenAI, and xAI. Groq charges per search but sets its own number, so it has no cap. Gemini, DeepSeek, Mistral, and Venice have no live search.",
             "A Deep Research run: about 40 cents, with up to twenty searches.",
             "A routine: the same as asking yourself.",
             "A long document costs more, because it goes in with the question."
@@ -3299,7 +3303,8 @@
       "author": "Otian AI",
       "visibility": "public",
       "created_at": "2026-10-10",
-      "updated_at": "2026-11-13",
+      "updated_at": "2026-12-29",
+      "min_app_version": "0.3.26",
       "section": "getting_started",
       "read_minutes": 4,
       "body": [
@@ -3337,7 +3342,8 @@
             "Anthropic (Claude), OpenAI (ChatGPT) and Groq say what Archie sends them is not used for training.",
             "Google (Gemini) and Mistral say the same of their paid tiers only. Their free tiers train on what you send.",
             "xAI (Grok): we could not check its terms, so read them before you connect it.",
-            "DeepSeek's privacy policy says it trains on personal data and stores it in China."
+            "DeepSeek's privacy policy says it trains on personal data and stores it in China.",
+            "Venice's privacy policy (November 2026) says Venice doesn't collect or keep what you send. On a model it marks Private, the company running the model may not keep or use it past the answer; on one marked Anonymized, that company may keep or use it."
           ]
         },
         {

@@ -9,7 +9,7 @@
        pre-paint script below and by applyTheme() in js/nav.js. -->
   <meta name="theme-color" content="#FCFAF8" />
   <title>Connecting your Venice account | Archie Docs | Otian AI</title>
-  <meta name="description" content="Run your agent on a Venice model by pasting Venice's address, a model name and a key into Another provider: about 10 minutes." />
+  <meta name="description" content="Paste a Venice API key into Archie: about 10 minutes, and credit on your Venice account." />
   <meta property="og:image" content="https://otianai.com/assets/og-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -413,16 +413,16 @@
         <header>
           <p class="dx-kicker">Connect your AI account</p>
           <h1>Connecting your Venice account</h1>
-          <p class="dx-lede">Run your agent on a Venice model by pasting Venice's address, a model name and a key into Another provider: about 10 minutes.</p>
-          <p class="dx-meta"><span><span class="dx-i" style="--ico:url(&quot;../../../assets/learn/icons/clock.svg&quot;)" aria-hidden="true"></span>2 min read</span><span>Last checked December 7, 2026</span></p>
+          <p class="dx-lede">Paste a Venice API key into Archie: about 10 minutes, and credit on your Venice account.</p>
+          <p class="dx-meta"><span><span class="dx-i" style="--ico:url(&quot;../../../assets/learn/icons/clock.svg&quot;)" aria-hidden="true"></span>2 min read</span><span>Last checked December 29, 2026</span></p>
         </header>
         <p class="dx-same">This guide is also in Archie: press Resources in the sidebar, then Guides. Where a step says this computer, it means the computer running Archie.</p>
         <details class="dx-toc-m"><summary>On this page</summary><ul><li><a href="#before-you-start">Before you start</a></li><li><a href="#youll-know-it-worked-when">You'll know it worked when</a></li><li><a href="#if-something-goes-wrong">If something goes wrong</a></li></ul></details>
         <div class="dx-body">
-          <p>Venice isn't one of the seven AI companies in Archie's list, and it still works: choose Another provider and paste three things copied from Venice.</p>
-          <p>Venice's model list marks each model Private or Anonymized. What those labels mean for your messages is Venice's to say, and its own site explains it.</p>
+          <p>Venice runs many companies' models on one key, and its list marks each one Private or Anonymized. Venice's privacy policy (effective November 26, 2026) says Venice doesn't collect or keep what you send. On a Private model, it says, the company running the model may not keep or use it past the answer; on an Anonymized one, that company may keep or use it.</p>
+          <p>Your agent starts on models Venice marks Private. If you'd rather pick your own, the model list under its Response quality setting says which kind the model you choose is.</p>
           <h2 id="before-you-start">Before you start<a class="dx-hash" href="#before-you-start" aria-label="Link to Before you start">#</a></h2>
-          <ul><li>A Venice account, made at venice.ai.</li><li>Credit on that account. You can make a key before adding any, but your agent can't answer until there is some.</li><li>About 10 minutes.</li></ul>
+          <ul><li>A Venice account, made at venice.ai.</li><li>Credit on that account, in dollars or in Diem. You can make a key before adding any, but your agent can't answer until there is some.</li><li>About 10 minutes.</li></ul>
           <ol class="dx-steps dx-setup"><li>
             <p>Open Venice's API settings on this computer, and sign in.</p>
             <p class="dx-copy"><code>https://venice.ai/settings/api</code><button type="button" class="dx-copy-b" data-copy="https://venice.ai/settings/api">Copy</button></p>
@@ -432,25 +432,16 @@
             <p class="dx-copy"><code>My Agent</code><button type="button" class="dx-copy-b" data-copy="My Agent">Copy</button></p>
             <p class="dx-aside">Leave Expires at empty, or the key stops working on that date. A spending limit is fine; your agent stops answering when it is reached, until the limit resets.</p>
           </li><li>
-            <p>Press Generate, and copy the key from the box Venice shows.</p>
+            <p>Press Generate, and copy all of the key from the box Venice shows. It starts with VENICE_INFERENCE_KEY_.</p>
           </li><li>
-            <p>In Archie, open your agent's Setup tab. Under AI account, press More AI companies, or a model on this computer, then choose Another provider.</p>
-          </li><li>
-            <p>Copy Venice's address into the Address box.</p>
-            <p class="dx-copy"><code>https://api.venice.ai/api/v1</code><button type="button" class="dx-copy-b" data-copy="https://api.venice.ai/api/v1">Copy</button></p>
-          </li><li>
-            <p>Copy a model name into the Model box. This one can use tools, which your agent needs to do things for you.</p>
-            <p class="dx-copy"><code>deepseek-v4-1-flash</code><button type="button" class="dx-copy-b" data-copy="deepseek-v4-1-flash">Copy</button></p>
-            <p class="dx-aside">It did best of the models we tried on Venice. Another model on Venice's list may work if it shows Function Calling; copy its name exactly, with every dash.</p>
-          </li><li>
-            <p>Paste your key in the key box, and press Connect.</p>
+            <p>Paste it in the box above.</p>
           </li></ol>
           <h2 id="youll-know-it-worked-when">You'll know it worked when<a class="dx-hash" href="#youll-know-it-worked-when" aria-label="Link to You'll know it worked when">#</a></h2>
-          <p>Archie tests the key at Venice's address before saving anything. Once it's saved, the Another provider row reads &quot;in use&quot;.</p>
+          <p>Within seconds, the AI account row reads &quot;✓ Venice&quot; in green.</p>
           <h2 id="if-something-goes-wrong">If something goes wrong<a class="dx-hash" href="#if-something-goes-wrong" aria-label="Link to If something goes wrong">#</a></h2>
-          <ul><li>Refused right away: copy the key again, all of it, with no space before or after.</li><li>Saved, but no answers: first copy the key again, as above. If that doesn't fix it, the Venice account may have no credit, which Archie can't check. Add credit on Venice's site.</li><li>Replies say something about the model: copy the model name again, exactly as Venice's list writes it.</li><li>Answers stopped partway through a day: the key's spending limit was reached. Raise or remove it in Venice's API settings.</li></ul>
-          <aside class="dx-note" aria-label="Note"><p>In our tests, the private models we tried on Venice, this one included, more often said something was saved when it wasn't than Claude does. When it matters, check the list or the calendar yourself.</p></aside>
-          <aside class="dx-note" aria-label="Note"><p>A photo you send your agent is read by GLM 5.3 Flash, a model of Venice's that can see, on the same key, for well under a cent a photo. Making pictures still needs the free Google key under Pictures. Web search is off on Another provider, because Archie can't know what a provider outside its list supports.</p></aside>
+          <ul><li>Refused right away: copy the whole key again, with no space before or after.</li><li>Saved, but no answers: the Venice account may have no credit. Add some on Venice's API settings page; your agent tells you when the balance has run out.</li><li>Answers stopped partway through a day: the key's spending limit was reached. Raise or remove it in Venice's API settings.</li><li>Set up before through Another provider: that keeps working as it is. Pick Venice and paste the key again to get the three Venice models behind the Response quality setting.</li></ul>
+          <aside class="dx-note" aria-label="Note"><p>In our tests, the private models on Venice more often said something was saved when it wasn't than Claude does. When it matters, check the list or the calendar yourself.</p></aside>
+          <aside class="dx-note" aria-label="Note"><p>A photo you send your agent is read by GLM 5.3 Flash, a model Venice marks Private that can see, on the same key, for well under a cent a photo. Making pictures still needs the free Google key under Pictures. Web search doesn't run on Venice yet; your agent answers from what it knows.</p></aside>
         </div>
         <nav class="dx-step" aria-label="Previous and next guide">
           <a class="dx-step-prev" rel="prev" href="../connect-openai/"><span class="dx-step-w"><span class="dx-i" style="--ico:url(&quot;../../../assets/learn/icons/arrow-left.svg&quot;)" aria-hidden="true"></span>Previous</span><span class="dx-step-t">Connecting your OpenAI (ChatGPT) account</span></a>
